@@ -38,7 +38,6 @@
           typescript = [ "prettier" ];
           typescriptreact = [ "prettier" ];
           toml = [ "taplo" ];
-          vue = [ "prettier" ];
         };
       };
     };
@@ -63,7 +62,6 @@
           "svelte"
           "pug"
           "typescriptreact"
-          "vue"
         ];
         html.filetypes = [
           "html"
@@ -81,7 +79,6 @@
           "svelte"
           "typescript"
           "typescriptreact"
-          "vue"
         ];
         ts_ls.filetypes = [
           "javascript"
@@ -89,7 +86,6 @@
           "typescript"
           "typescriptreact"
         ];
-        vue_ls.filetypes = [ "vue" ];
       };
       onAttach = ''
         local map = function(keys, func, desc, mode, opts)

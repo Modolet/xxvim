@@ -7,7 +7,6 @@
       tailwindcss-language-server
       typescript
       typescript-language-server
-      vue-language-server
     ];
 
     plugins.treesitter.grammarPackages = with config.plugins.treesitter.package.builtGrammars; [
@@ -17,7 +16,6 @@
       jsdoc
       tsx
       typescript
-      vue
     ];
 
     plugins.lsp.servers = {
@@ -26,10 +24,6 @@
       html.enable = true;
       tailwindcss.enable = true;
       ts_ls.enable = true;
-      vue_ls = {
-        enable = true;
-        tslsIntegration = true;
-      };
     };
   };
 }
