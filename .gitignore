@@ -3,4 +3,5 @@
 /.direnv
 /.envrc
 .DS_Store
+nvim.log
 
